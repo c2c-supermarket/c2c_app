@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "930874143785",
+    "project_id": "project-c2c-app",
+    "storage_bucket": "project-c2c-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:930874143785:android:a731424b1f44d8bdcf9838",
+        "android_client_info": {
+          "package_name": "com.c2c.c2capp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBL8VW0OYN5YOkm6ONzctRcCtedXVD5REU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
